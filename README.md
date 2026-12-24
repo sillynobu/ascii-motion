@@ -21,10 +21,9 @@ cd ascii-motion
 
 1. open **install.bat**
 
-2. 
-```bash
-pip install pygame numpy
-```
+2. ```bash
+    pip install pygame numpy
+  ```
 
 
 #### 3. Run an animation:
