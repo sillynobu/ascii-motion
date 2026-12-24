@@ -23,7 +23,7 @@ cd ascii-motion
 
 2. ```bash
     pip install pygame numpy
-  ```
+   ```
 
 
 #### 3. Run an animation:
